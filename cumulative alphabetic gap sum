@@ -1,0 +1,6 @@
+s=input("enter your string:")
+sumi=0
+for i in range(len(s)-1):
+    sumi+=(ord(s[i+1])-ord(s[i]))
+    
+print(sumi)
