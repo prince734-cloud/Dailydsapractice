@@ -1,0 +1,21 @@
+
+ls=list(map(int, input().split()))
+
+
+
+total=0
+
+while len(ls)>1:
+    ls.sort(reverse=True)
+    first=ls.pop()
+    second=ls.pop()
+    
+    cost=first+second
+    total+=cost
+    ls.append(cost)
+
+print(total)
+    
+    
+    
+
